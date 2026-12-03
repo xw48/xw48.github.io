@@ -30,7 +30,7 @@ redirect_from:
 
 <h3>News</h3>
 <ul>
-  <li>(10/2026) One paper targeting measurable privacy compliance analysis has been accepted to USENIX Security ’27. Congrats, Sungju and Jiyoun! Also, thanks to my longtime friend, Yeonjoon, for allowing the students to work on this topic. </li>
+  <li>(10/2026) One paper targeting measurable privacy compliance analysis has been accepted to USENIX Security ’27. Congrats, Sungju and Jiyoun! Also, thanks, Yeonjoon, for allowing the students to work on this topic. </li>
   <li>(10/2026) One paper on testing privacy risks of agentic workflows is accepted to ICSE'27. Congrats, Yixi. </li>
   <li>(09/2026) Together with Drs. Yao Li and Yunying (Susan) Zhong, we joined the Legacy Pointe Healthy Aging Fair to showcase our deceptive-design learning platform (<a href="https://xw48.github.io/dptrek/" target="_blank" rel="noopener">Project Page</a>) to 40+ senior community members. </li>
   <li>(09/2026) Two papers on online ad fraud and the practical usability of differential privacy accepted at CCS'26 and NDSS'27! Congrats, Song and Bill! </li>
