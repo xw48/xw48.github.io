@@ -65,7 +65,7 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
         <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" target="_blank" rel="noopener">[PDF]</a>
         <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
       </font>
-      <br>Sungju Yun, Jiyoun So, Xueqiang Wang, Yeonjoon Lee
+      <br>Sungju Yun, Jiyoun So, Yeonjoon Lee, Xueqiang Wang
       <br><i>In USENIX Security'27</i>
     </li>
     <li>
