@@ -17,7 +17,8 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
 <ul>
   <li>
     <strong>Privacy Compliance of Real-World Systems</strong> (e.g., Agentic, Mobile, IoT):
-    <a href="https://xw48.github.io/files/placeholder.pdf" target="_blank" rel="noopener">[ICSE'27]</a>,
+    <a href="https://xw48.github.io/files/placeholder.pdf" target="_blank" rel="noopener">[USENIX Security'27]</a>,
+    <a href="https://xw48.github.io/files/lin2027agentraft.pdf" target="_blank" rel="noopener">[ICSE'27]</a>,
     <a href="https://xw48.github.io/files/ye2026when.pdf" target="_blank" rel="noopener">[S&amp;P'26c]</a>,
     <a href="https://xw48.github.io/files/hu2026navigating.pdf" target="_blank" rel="noopener">[S&amp;P'26b]</a>,
     <a href="https://xw48.github.io/files/ye2026understanding.pdf" target="_blank" rel="noopener">[S&amp;P'26a]</a>,
@@ -48,7 +49,7 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
   </li>
 <li>
     <strong>Cybercrime and Online Deception</strong>:
-    <a href="" target="_blank" rel="noopener">[CCS'26]</a>,
+    <a href="" target="https://xw48.github.io/files/wu2026when.pdf" rel="noopener">[CCS'26]</a>,
     <a href="https://xw48.github.io/files/fegen.pdf" target="_blank" rel="noopener">[EuroS&amp;P'24]</a>,
     <a href="https://xw48.github.io/files/cai2023darpa.pdf" target="_blank" rel="noopener">[DSN'23]</a>,
     <a href="https://xw48.github.io/files/lee2019understandingi.pdf" target="_blank" rel="noopener">[USENIX Security'19]</a>,
@@ -60,8 +61,17 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
 <ul>
     <li>
       <font size="4">
-        <strong>AgentRaft: Detecting Data Over-Exposure in LLM Agents via Fine-grained Prompt Generation and Data Flow Inspection</strong>
+        <strong>From Regulation to Software Artifacts: Exploring Real-World Privacy Noncompliance Case Construction for Measurable Privacy Compliance Analysis</strong>
         <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" rel="noopener">[PDF]</a>
+        <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
+      </font>
+      <br>Sungju Yun, Jiyoun So, Xueqiang Wang, Yeonjoon Lee
+      <br><i>In USENIX Security'27</i>
+    </li>
+    <li>
+      <font size="4">
+        <strong>AgentRaft: Detecting Data Over-Exposure in LLM Agents via Fine-grained Prompt Generation and Data Flow Inspection</strong>
+        <a style="color:#3364FF" href="https://xw48.github.io/files/lin2027agentraft.pdf" rel="noopener">[PDF]</a>
         <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
       </font>
       <br>Yixi Lin, Jiangrong Wu, Xueqiang Wang, Xinyuan Zhang, Yuhong Nan
@@ -79,7 +89,7 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
     <li>
       <font size="4">
         <strong>When Ad Networks Misbehave: Understanding Risks of Semi-Drive-By Splash Ads</strong>
-        <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" rel="noopener">[PDF]</a>
+        <a style="color:#3364FF" href="https://xw48.github.io/files/wu2026when.pdf" rel="noopener">[PDF]</a>
         <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
       </font>
       <br>Song Wu, Bo Wang, Yifan Zhang, YinFeng Cao, Xueqiang Wang
