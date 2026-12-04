@@ -62,7 +62,7 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
     <li>
       <font size="4">
         <strong>From Regulation to Software Artifacts: Exploring Real-World Privacy Noncompliance Case Construction for Measurable Privacy Compliance Analysis</strong>
-        <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" rel="noopener">[PDF]</a>
+        <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" target="_blank" rel="noopener">[PDF]</a>
         <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
       </font>
       <br>Sungju Yun, Jiyoun So, Xueqiang Wang, Yeonjoon Lee
@@ -71,8 +71,8 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
     <li>
       <font size="4">
         <strong>AgentRaft: Detecting Data Over-Exposure in LLM Agents via Fine-grained Prompt Generation and Data Flow Inspection</strong>
-        <a style="color:#3364FF" href="https://xw48.github.io/files/lin2027agentraft.pdf" rel="noopener">[PDF]</a>
-        <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
+        <a style="color:#3364FF" href="https://xw48.github.io/files/lin2027agentraft.pdf" target="_blank" rel="noopener">[PDF]</a>
+        <a style="color:#CE33FF" href="https://xw48.github.io/files/lin2027agentraft.bib" target="_blank" rel="noopener">[Bib]</a>
       </font>
       <br>Yixi Lin, Jiangrong Wu, Xueqiang Wang, Xinyuan Zhang, Yuhong Nan
       <br><i>In ICSE'27</i>
@@ -80,7 +80,7 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
     <li>
       <font size="4">
         <strong>Demystifying the DP-friendliness of Vision Transformers: Impact of Inductive Biases and Efficiency Mechanisms</strong>
-        <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" rel="noopener">[PDF]</a>
+        <a style="color:#3364FF" href="https://xw48.github.io/files/placeholder.pdf" target="_blank" rel="noopener">[PDF]</a>
         <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
       </font>
       <br>Sungbin Park, Xueqiang Wang, Yeonjoon Lee, Sungju Yun
@@ -89,8 +89,8 @@ My research broadly spans privacy, security, and trustworthy computing, with a f
     <li>
       <font size="4">
         <strong>When Ad Networks Misbehave: Understanding Risks of Semi-Drive-By Splash Ads</strong>
-        <a style="color:#3364FF" href="https://xw48.github.io/files/wu2026when.pdf" rel="noopener">[PDF]</a>
-        <a style="color:#CE33FF" target="_blank" rel="noopener">[Bib]</a>
+        <a style="color:#3364FF" href="https://xw48.github.io/files/wu2026when.pdf" target="_blank" rel="noopener">[PDF]</a>
+        <a style="color:#CE33FF" href="https://xw48.github.io/files/wu2026when.bib" target="_blank" rel="noopener">[Bib]</a>
       </font>
       <br>Song Wu, Bo Wang, Yifan Zhang, YinFeng Cao, Xueqiang Wang
       <br><i>In ACM CCS'26</i>
