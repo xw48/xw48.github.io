@@ -10,17 +10,17 @@ hide_title: true
 
 ## My Current PhD Students at UCF
 
-- <a href="https://yjz2001.github.io/" target="_blank" rel="noopener">Jingzhou Ye</a> (PhD, Fall 2023) [EuroS&P'24, USENIX Security'25, CHI'25, S&P'26a, S&P'26c] [Recipient of the FCI Student Scholarship]
-- <a href="https://yorca.github.io/" target="_blank" rel="noopener">Zhaojie Hu</a> (PhD, Fall 2023) [EuroS&P'24, USENIX Security'24, S&P'26b] [Recipient of the ORCGS Doctoral Fellowship]
+- <a href="https://yjz2001.github.io/" target="_blank" rel="noopener">Jingzhou Ye</a> (PhD, Fall 2023) — Recipient of the FCI Student Scholarship
+- <a href="https://yorca.github.io/" target="_blank" rel="noopener">Zhaojie Hu</a> (PhD, Fall 2023) — Recipient of the ORCGS Doctoral Fellowship
 - Jihwan Song (PhD, Fall 2025)
 - Taiwo Olabamipe (PhD, Fall 2025)
 
 ## I also worked closely with the following students
 
-- Sungbin Park (Hanyang University) [IoTJ'24, JNCA'24, NDSS'27]
-- Yifan Zhang (Indiana University Bloomington; joined SDSU as a tenure-track assistant professor) [USENIX Security'23, USENIX Security'24]
-- Tao Jing (Huazhong University of Science and Technology) [USENIX Security'25]
-- Zhaoxin Cai (Sun Yat-sen University) [DSN'23]
+- Sungbin Park (Hanyang University)
+- Yifan Zhang (Indiana University Bloomington) — Joined SDSU as a tenure-track assistant professor
+- Tao Jing (Huazhong University of Science and Technology)
+- Zhaoxin Cai (Sun Yat-sen University)
 
 ## Past Students and Mentees
 
