@@ -86,3 +86,124 @@ $x-large: 1400px;
 .news-scroll::-webkit-scrollbar-track {
     background: transparent;
 }
+
+/* ==========================================================
+   Publication Page
+   ========================================================== */
+
+/* Research overview */
+
+.publications-page .research-overview {
+    padding-left: 1.25em;
+    margin-bottom: 1.8em;
+}
+
+.publications-page .research-overview li {
+    margin-bottom: 0.9em;
+    line-height: 1.65;
+}
+
+.publications-page .research-overview strong {
+    color: #284d6c;
+}
+
+.publications-page .research-overview a,
+.publications-page .publication-links a {
+    color: #28618a;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.publications-page .research-overview a:hover,
+.publications-page .publication-links a:hover,
+.publications-page .research-overview a:focus,
+.publications-page .publication-links a:focus {
+    text-decoration: underline;
+}
+
+.publications-page .research-overview a {
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+
+/* Publication list */
+
+.publications-page .publication-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0;
+}
+
+.publications-page .publication-list > li {
+    padding: 0.65em 0;
+    margin: 0;
+    border-bottom: 1px solid #e4e7eb;
+    line-height: 1.5;
+}
+
+.publications-page .publication-list > li:last-child {
+    border-bottom: 0;
+}
+
+
+/* Publication titles */
+
+.publications-page .publication-title {
+    font-size: 1.05em;
+    font-weight: 600;
+}
+
+
+/* Publication authors */
+
+.publications-page .publication-authors {
+    color: #454b52;
+    font-size: 0.94em;
+}
+
+.publications-page .publication-authors .publication-self {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+
+/* Publication venues */
+
+.publications-page .publication-venue {
+    color: #284d6c;
+    font-weight: 600;
+    font-size: 0.94em;
+}
+
+
+/* Publication resource links */
+
+.publications-page .publication-venue,
+.publications-page .publication-links {
+    display: inline;
+}
+
+.publications-page .publication-links {
+    font-size: 0.86em;
+    margin-left: 0.6em;
+}
+
+.publications-page .publication-links a,
+.publications-page .publication-links .unavailable-link {
+    display: inline-block;
+    margin-right: 0.35em;
+}
+
+.publications-page .unavailable-link {
+    color: #777;
+}
+
+
+/* Publication awards */
+
+.publications-page .publication-award {
+    color: #946200;
+    font-size: 0.9em;
+    font-weight: 600;
+}
