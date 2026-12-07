@@ -3,6 +3,7 @@ layout: archive
 title: "Research"
 permalink: /publications/
 author_profile: true
+hide_title: true
 ---
 
 <div class="publications-page" markdown="0">
