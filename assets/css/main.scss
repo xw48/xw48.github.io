@@ -207,3 +207,65 @@ $x-large: 1400px;
     font-size: 0.9em;
     font-weight: 600;
 }
+
+/* ==========================================================
+   Professional Service Page
+   ========================================================== */
+
+.services-page h2 {
+    color: #284d6c;
+    font-size: 1.25em;
+    margin-top: 1.6em;
+    margin-bottom: 0.6em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid #dce3e9;
+}
+
+.services-page h2:first-child {
+    margin-top: 0;
+}
+
+.services-page .service-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 1.5em;
+}
+
+.services-page .service-list > li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1.5em;
+    padding: 0.35em 0;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.services-page .service-name {
+    color: #333333;
+    font-weight: 500;
+}
+
+.services-page .service-year {
+    color: #626b75;
+    font-size: 0.95em;
+    white-space: nowrap;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Mobile-friendly layout */
+
+@media (max-width: 600px) {
+    .services-page .service-list > li {
+        flex-direction: column;
+        gap: 0.1em;
+        padding: 0.4em 0;
+    }
+
+    .services-page .service-year {
+        text-align: left;
+        font-size: 0.9em;
+    }
+}
