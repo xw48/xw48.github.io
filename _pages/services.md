@@ -13,7 +13,7 @@ hide_title: true
   <ul class="service-list">
     <li>
       <span class="service-name">ACM CCS</span>
-      <span class="service-year">2024, 2025, 2026</span>
+      <span class="service-year">2024, 2025, 2026, 2027</span>
     </li>
     <li>
       <span class="service-name">USENIX Security</span>
@@ -22,6 +22,10 @@ hide_title: true
     <li>
       <span class="service-name">NDSS</span>
       <span class="service-year">2026, 2027</span>
+    </li>
+    <li>
+      <span class="service-name">WiSec</span>
+      <span class="service-year">2027</span>
     </li>
     <li>
       <span class="service-name">AsiaCCS</span>
@@ -41,7 +45,7 @@ hide_title: true
 
   <ul class="service-list">
     <li>
-      <span class="service-name">ACM CCS &mdash; Registration Chair</span>
+      <span class="service-name">ACM CCS &ndash; Registration Chair</span>
       <span class="service-year">2024</span>
     </li>
   </ul>
