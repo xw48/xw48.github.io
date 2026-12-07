@@ -6,6 +6,8 @@ author_profile: true
 hide_title: true
 ---
 
+<div class="publications-page" markdown="1">
+
 ## My Current PhD Students at UCF
 
 - <a href="https://yjz2001.github.io/" target="_blank" rel="noopener">Jingzhou Ye</a> (PhD, Fall 2023) [EuroS&P'24, USENIX Security'25, CHI'25, S&P'26a, S&P'26c] [Recipient of the FCI Student Scholarship]
@@ -29,3 +31,5 @@ hide_title: true
 <!--
 <a href="https://xw48.github.io/faqs">FAQs for Future Students</a>
 -->
+
+</div>
