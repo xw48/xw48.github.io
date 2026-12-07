@@ -6,7 +6,7 @@ main:
   - title: "Students"
     url: /students/
 
-  - title: "Services"
+  - title: "Service"
     url: /services/
 
   - title: "Teaching"
