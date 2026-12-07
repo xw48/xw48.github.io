@@ -11,7 +11,7 @@ student_groups:
       - name: Jingzhou Ye
         initials: JY
         website: https://yjz2001.github.io/
-        photo:
+        photo: /images/students/jingzhou.png
         type: PhD in CS
         period: Fall 2023 – Present
         honors: 2025 FCI Student Fellowship; 2026 IEEE S&P Student Travel Grant; CHI 2025 Best Paper Award
@@ -19,14 +19,15 @@ student_groups:
       - name: Zhaojie Hu
         initials: ZH
         website: https://yorca.github.io/
-        photo:
+        photo: /images/students/zhaojie.jpg
         type: PhD in CS
         period: Fall 2023 – Present
         honors: ORCGS Doctoral Fellowship
 
       - name: Taiwo Olabamipe
         initials: TO
-        photo:
+        website: https://github.com/olabamipetaiwo
+        photo: /images/students/taiwo.jpg
         type: PhD in CS
         period: Fall 2025 – Present
 
@@ -83,6 +84,7 @@ student_groups:
 
       - name: Yifan Zhang
         initials: YZ
+        website: https://1phan.com/
         photo:
         type: PhD Student, Indiana University Bloomington
         period: Fall 2021 – Spring 2024
@@ -96,6 +98,7 @@ student_groups:
 
       - name: Song Wu
         initials: SW
+        website: https://researchersongwu.github.io/
         photo:
         type: Independent Researcher
         period: Fall 2025 – Spring 2026
