@@ -16,17 +16,9 @@ redirect_from:
   </tr>
 </table>
 
-<!--
-<h3>Short Bio</h3>
--->
-
 <p>Xueqiang (Brandon) Wang is an Assistant Professor of Computer Science at <a href="https://www.cs.ucf.edu/" target="_blank" rel="noopener">University of Central Florida (UCF)</a>, where he is also a member of the Cyber Security and Privacy Cluster (<a href="https://cyber.cs.ucf.edu/" target="_blank" rel="noopener">CyberSP</a>). Dr. Wang obtained his Ph.D. in 2021 from Indiana University Bloomington, and worked in security and privacy teams at Symantec Research Labs, NIO USA, and Amazon Lab126. Prior to that, he earned a Master’s degree (2015) from the Chinese Academy of Sciences (CAS), and a Bachelor’s degree (2012) from the University of Science and Technology of China (USTC).</p>
 
-<!--
-<h3>Recent Research Interests & Areas</h3>
--->
-
-<p>Dr. Wang leads the Security and PRIvacy for smarT systems (<b>SPIRIT</b>) Lab at UCF. His research investigates security and privacy risks in real-world software ecosystems, with a focus on privacy compliance, software supply chain security, and online deception across mobile and IoT systems and emerging agentic AI systems. Complementing this technical analysis, his work also develops developer- and user-centered solutions, including security- and privacy-oriented methodologies for software design and development, as well as educational interventions, to mitigate these risks and their potential harms. This interdisciplinary research brings together cybersecurity, privacy, human-computer interaction, and software engineering to address real-world challenges.</p>
+<p>Dr. Wang leads the Security and PRIvacy for smarT systems (<b>SPIRIT</b>) Lab at UCF. His research investigates security and privacy risks in real-world software ecosystems, with a focus on <strong>privacy compliance, software supply chain security, and online deception</strong> across mobile and IoT systems and emerging <strong>agentic AI systems</strong>. Complementing this technical analysis, his work also develops <strong>developer- and user-centered solutions</strong>, including security- and privacy-oriented methodologies for software design and development, as well as educational interventions, to mitigate these risks and their potential harms. This interdisciplinary research brings together cybersecurity, privacy, human-computer interaction, and software engineering to address real-world challenges.</p>
 
 <h3>News</h3>
 
