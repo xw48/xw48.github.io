@@ -74,7 +74,7 @@ student_groups:
         type: Graduate Student Hourly
         period: Fall 2026 – Present
 
-  - title: "Student Research Collaborators and Mentees"
+  - title: "Student Research Collaborators"
     students:
       - name: Sungbin Park
         initials: SP
@@ -115,7 +115,7 @@ student_groups:
         type: Hanyang University
         period: Fall 2025 – Fall 2026
 
-  - title: "Other Student Researchers"
+  - title: "Other Students and/or Mentees"
     students:
       - name: Omar Saleme
         initials: OS
