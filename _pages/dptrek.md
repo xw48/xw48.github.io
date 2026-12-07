@@ -3,9 +3,10 @@ layout: archive
 title: "DPTrek"
 permalink: /dptrek/
 author_profile: true
+hide_title: true
 ---
 
-## SaTC 2.0: EDU: Experiential Learning of Dark Patterns for Cybersecurity and Privacy
+## DPTrek: An Experiential Learning Platform for Understanding and Navigating Dark Patterns
 
 ---
 
@@ -26,7 +27,7 @@ This project is bridging the critical gap by developing a dark patterns learning
   * [2024-25 Seed Funding Program at UCF](https://hospitality.ucf.edu/news/recipients-of-the-2024-25-seed-funding-program-announced/)
   * [Richard Tucker Gerontology Applied Research Award Program LIFE at UCF](https://lifeatucf.org/life-gerontology-research-award-instructions/)
 
-## People
+### People
 
 ---
 
@@ -37,7 +38,7 @@ This project is bridging the critical gap by developing a dark patterns learning
 * Safoora Moazam, M.S. Student Researcher (UCF SMST)
 * Jingzhou Ye, Ph.D. Student Researcher (UCF CS)
 
-## Releases of Software, Datasets, and Other Materials
+### Releases of Software, Datasets, and Other Materials
 
 ---
 
@@ -47,7 +48,7 @@ This project is bridging the critical gap by developing a dark patterns learning
 * Slides: [Life at UCF - 2025](https://xw48.github.io/files/dptrek/LIFE%20at%20UCF%20-%20Short.pdf), [Life at UCF - 2026](https://xw48.github.io/files/dptrek/LIFE%20at%20UCF%20-%202026.pdf)
 * Datasets: [PRODEGENS](https://github.com/SPIRIT-security/PRODEGENs_material)
 
-## Publications
+### Publications
 
 ---
 
@@ -60,7 +61,7 @@ This project is bridging the critical gap by developing a dark patterns learning
 * [Conference] Zhaojie Hu, and Xueqiang Wang.
   "[Navigating Developers’ Quagmire: LLM-Enabled Privacy Compliance Analysis for SDK Integrations](https://xw48.github.io/files/hu2026navigating.pdf)." In Proceedings of IEEE Security & Privacy'26.
 
-## Activities and Outreach
+### Activities and Outreach
 
 ---
 * October, 2026, I give a talk about deceptive patterns and our education platform to members of LIFE at UCF, "Spotting Online Tricks: Understanding Deceptive Patterns and Learning to Navigate Them", Orlando, FL.
