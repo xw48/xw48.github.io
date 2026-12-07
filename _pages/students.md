@@ -8,14 +8,6 @@ hide_title: true
 student_groups:
   - title: "Graduate Students at UCF"
     students:
-      - name: Jingzhou Ye
-        initials: JY
-        website: https://yjz2001.github.io/
-        photo: /images/students/jingzhou.png
-        type: PhD in CS
-        period: Fall 2023 – Present
-        honors: 2025 FCI Student Fellowship; 2026 IEEE S&P Student Travel Grant; CHI 2025 Best Paper Award
-
       - name: Zhaojie Hu
         initials: ZH
         website: https://yorca.github.io/
@@ -23,6 +15,14 @@ student_groups:
         type: PhD in CS
         period: Fall 2023 – Present
         honors: ORCGS Doctoral Fellowship
+
+      - name: Jingzhou Ye
+        initials: JY
+        website: https://yjz2001.github.io/
+        photo: /images/students/jingzhou.png
+        type: PhD in CS
+        period: Fall 2023 – Present
+        honors: 2025 FCI Student Fellowship; 2026 IEEE S&P Student Travel Grant; CHI 2025 Best Paper Award
 
       - name: Taiwo Olabamipe
         initials: TO
@@ -90,12 +90,6 @@ student_groups:
         period: Fall 2021 – Spring 2024
         honors: Joined SDSU as a tenure-track assistant professor
 
-      - name: Tao Jing
-        initials: TJ
-        photo:
-        type: PhD Student, Huazhong University of Science and Technology
-        period: Summer 2023 – Fall 2024
-
       - name: Song Wu
         initials: SW
         website: https://researchersongwu.github.io/
@@ -103,6 +97,12 @@ student_groups:
         type: Independent Researcher
         period: Fall 2025 – Spring 2026
 
+      - name: Tao Jing
+        initials: TJ
+        photo:
+        type: PhD Student, Huazhong University of Science and Technology
+        period: Summer 2023 – Fall 2024
+        
       - name: Sungju Yun
         initials: SY
         photo:
@@ -122,7 +122,6 @@ student_groups:
         photo:
         type: CAHSI REU, Universidad de Puerto Rico
         period: Fall 2023 – Spring 2024
-        honors: Joined the MS in CyberSP program at UCF
 
       - name: Edelma Saenz
         initials: ES
