@@ -3,19 +3,25 @@ layout: archive
 title: "Honors"
 permalink: /honors/
 author_profile: true
+hide_title: true
 ---
 
-<ul>  
-<li>Best Paper Award, ACM CHI, 2025.</li>
-<li>Vulnerability Bounty Reward, $5000, Google, 2019.</li>
-<li>Best Applied Security Paper Award TOP-10 Finalists, CSAW 2019.</li>
-<li>Best Applied Security Paper Award TOP-10 Finalists, CSAW 2018.</li>
-<li>Vulnerability Bounty Reward, $9500, Facebook, 2017.</li>
-<li>Vulnerability Bounty Reward, $1120, Twitter, 2017.</li>
-<li>2015 Dean’s Award, IIE, CAS.</li>
-<li>2011 Outstanding Student Scholarship, USTC.</li>
+<div class="publications-page" markdown="1">
+
+## Honors and Awards
+
+- **Best Paper Award**, ACM CHI, 2025.
+- Vulnerability Bounty Reward, $5,000, Google, 2019.
+- **Best Applied Security Paper Award, Top-10 Finalist**, CSAW 2019.
+- **Best Applied Security Paper Award, Top-10 Finalist**, CSAW 2018.
+- Vulnerability Bounty Reward, $9,500, Facebook, 2017.
+- Vulnerability Bounty Reward, $1,120, Twitter, 2017.
+- Dean’s Award, IIE, CAS, 2015.
+- Outstanding Student Scholarship, USTC, 2011.
+
 <!--
-  <li>National Scholarship, Ministry of Education of the P.R. China 2010.</li>
-  <li>National Scholarship, Ministry of Education of the P.R. China 2009.</li>
+- National Scholarship, Ministry of Education of the P.R. China, 2010.
+- National Scholarship, Ministry of Education of the P.R. China, 2009.
 -->
-</ul>
+
+</div>
