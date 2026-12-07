@@ -26,7 +26,7 @@ $medium-wide: 980px;
 $large: 1040px;
 $x-large: 1400px;
 
-@import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "vendor/breakpoint/breakpoint";
 @import "variables";
 @import "mixins";
 @import "vendor/susy/susy";
@@ -108,7 +108,8 @@ $academic-award: #946200;
 /* Shared body text */
 
 .publications-page,
-.services-page {
+.services-page,
+.students-page {
     color: $academic-text;
     line-height: 1.6;
 }
@@ -117,7 +118,8 @@ $academic-award: #946200;
 /* Shared section headings */
 
 .publications-page h2,
-.services-page h2 {
+.services-page h2,
+.students-page h2 {
     color: $academic-heading;
     font-size: 1.25em;
     font-weight: 600;
@@ -131,15 +133,18 @@ $academic-award: #946200;
 /* Shared hyperlinks */
 
 .publications-page a,
-.services-page a {
+.services-page a,
+.students-page a {
     color: $academic-link;
     text-decoration: none;
 }
 
 .publications-page a:hover,
 .services-page a:hover,
+.students-page a:hover,
 .publications-page a:focus,
-.services-page a:focus {
+.services-page a:focus,
+.students-page a:focus {
     text-decoration: underline;
 }
 
@@ -300,10 +305,100 @@ $academic-award: #946200;
 
 
 /* ==========================================================
+   Students Page
+   ========================================================== */
+
+/* Student list */
+
+.students-page .student-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 1.5em;
+}
+
+.students-page .student-list > li {
+    padding: 0.65em 0;
+    margin: 0;
+    border-bottom: 1px solid $academic-border;
+    line-height: 1.5;
+}
+
+.students-page .student-list > li:last-child {
+    border-bottom: 0;
+}
+
+
+/* Student name and academic period */
+
+.students-page .student-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1.5em;
+}
+
+.students-page .student-name {
+    color: $academic-text;
+    font-size: 1.05em;
+    font-weight: 600;
+}
+
+.students-page .student-period {
+    color: $academic-secondary;
+    font-size: 0.94em;
+    white-space: nowrap;
+    text-align: right;
+}
+
+
+/* Academic affiliation */
+
+.students-page .student-affiliation {
+    color: $academic-secondary;
+    font-size: 0.94em;
+}
+
+
+/* Student publications */
+
+.students-page .student-publications {
+    color: $academic-heading;
+    font-size: 0.94em;
+    margin-top: 0.15em;
+}
+
+
+/* Scholarships, fellowships, and career achievements */
+
+.students-page .student-honor {
+    color: $academic-award;
+    font-size: 0.94em;
+    font-weight: 600;
+    margin-top: 0.15em;
+}
+
+
+/* Past students and mentees */
+
+.students-page .former-student-list > li {
+    padding: 0.35em 0;
+    border-bottom: 0;
+}
+
+.students-page .former-student-list .student-name {
+    font-size: 1em;
+    font-weight: 500;
+}
+
+
+/* ==========================================================
    Mobile-Friendly Layout
    ========================================================== */
 
 @media (max-width: 600px) {
+
+    /* Professional service page */
 
     .services-page .service-list > li {
         flex-direction: column;
@@ -312,6 +407,19 @@ $academic-award: #946200;
     }
 
     .services-page .service-year {
+        text-align: left;
+        font-size: 0.9em;
+    }
+
+
+    /* Students page */
+
+    .students-page .student-header {
+        flex-direction: column;
+        gap: 0.1em;
+    }
+
+    .students-page .student-period {
         text-align: left;
         font-size: 0.9em;
     }
