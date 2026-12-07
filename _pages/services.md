@@ -3,6 +3,7 @@ layout: archive
 title: "Professional Service"
 permalink: /services/
 author_profile: true
+hide_title: true
 ---
 
 <div class="services-page" markdown="0">
